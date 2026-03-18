@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Evening Reset</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head> 
+
+  <body>
+    <main class="container">
+
+      <div id="checkin" class="panel">
+
+        <header class="header">
+          <h1>Evening Reset 🌙</h1>
+          <p>A gentle pause at the end of the day.</p>
+        </header>
+      
+        <section class="section">
+          <h2>Energy</h2>
+          <div class="options">
+            <button class="pill" type="button">Low</button>
+            <button class="pill" type="button">Medium</button>
+            <button class="pill" type="button">High</button>
+          </div>
+        </section>
+      
+        <section class="section">
+          <h2>Worked out today?</h2>
+          <div class="options">
+            <button class="pill" type="button">Yes</button>
+            <button class="pill" type="button">No</button>
+          </div>
+        </section>
+      
+        <section class="section">
+          <h2>Time available</h2>
+          <div class="options">
+            <button class="pill" type="button">15 min</button>
+            <button class="pill" type="button">30 min</button>
+            <button class="pill" type="button">60+ min</button>
+          </div>
+        </section>
+      
+        <button id="resetBtn" class="primary" type="button" disabled>
+          Reset my evening
+        </button>
+
+        <p class="hint">Open once. Decide gently. Close the tab.</p>
+
+      </div>
+
+      <section id="result" class="result panel is-hidden gone" aria-live="polite">
+        <h2 id="resultTitle" class="result-title" tabindex="-1">Tonight’s Focus</h2>
+              
+        <div class="result-block">
+          <div class="label">Primary intention</div>
+          <div id="focusText" class="value">—</div>
+        </div>
+      
+        <div class="result-block">
+          <div class="label">Food suggestion</div>
+          <div id="foodText" class="value">—</div>
+        </div>
+      
+        <p id="messageText" class="message">—</p>
+      </section>
+
+      <button id="clearBtn" class="reset-link panel is-hidden gone" type="button">
+        Reset choices
+      </button> 
+
+    </main>
+    <script src="script.js"></script>
+    </body>
+</html>
